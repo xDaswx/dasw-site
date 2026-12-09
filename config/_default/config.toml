@@ -21,10 +21,7 @@ buildFuture = false
   anchor = 'Center'
 
 [taxonomies]
-  tag = "tags"
-  category = "categories"
-  author = "authors"
-  series = "series"
+  tag = "tags" # categories/authors/series were unused and only produced empty pages
 
 [sitemap]
   changefreq = 'daily'

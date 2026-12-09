@@ -2,10 +2,13 @@
 title: "Tournament Dashboard Management"
 date: 2023-11-03T15:29:32+08:00
 lastmod: 2024-03-10T15:29:32+08:00
-tags: ["Html/Css","Angular", "PostgreSQL", "Sequelize", "TypeScript", ".NET", "Not available"]
-summary: ""
+tags: ["Html/Css","Angular", "PostgreSQL", "Sequelize", "TypeScript", ".NET"]
+
+weight: 3
+role: "Contributor · Scopely / Exit Games"
 slug: stumblehelper
-description: "Custom Dashboard (tour's-sdk sub service) for Stumble Guys team"
+description: "Internal tournament management dashboard for the Stumble Guys team, built as a sub-service of Exit Games' tournament SDK with Angular, TypeScript, PostgreSQL and .NET."
+summary: "Internal tournament management dashboard for the Stumble Guys team, part of Exit Games' tournament SDK."
 ---
 
 ## 1. Information

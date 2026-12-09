@@ -1,0 +1,13 @@
+{{/* Showcase list: Blowfish's default list always groups by year (date order).
+     Here projects follow front matter `weight` (featured first), then date. */}}
+{{ define "main" }}
+<header>
+  <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+</header>
+<section class="prose max-w-full dark:prose-invert">{{ .Content | emojify }}</section>
+<section class="w-full grid gap-4 mt-8 sm:grid-cols-2 md:grid-cols-3">
+  {{ range .Pages }}
+  {{ partial "article-link/card.html" . }}
+  {{ end }}
+</section>
+{{ end }}

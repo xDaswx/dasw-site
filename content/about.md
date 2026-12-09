@@ -1,126 +1,38 @@
 ---
 title: "About"
+description: "About Dasw (xDaswx): software developer from São Paulo, Brazil, building game services, backends and infrastructure since 2017. Owner of Stumble Cups 0.56 and creator of Stumble Labs."
 showDate: false
 showViews: false
 showWordCount: false
 showReadingTime: false
 showLikes: false
-# showTableOfContents: false
+showAuthor: false
+showTableOfContents: false
 ---
-          
-### Dasw
 
-</h1>
-<img align="right" alt="Dasw art" height="340" src="https://github.com/xDaswx/xDaswx/assets/69166890/7bb9a2c7-d299-43f8-a751-e0253f7edea0" class="medium-zoom-image" style="
-    height: 100px;
-">
-<p>I'm a Back-end Developer based in São Paulo, Brazil, currently studying Software Development with Agile Methodology. My programming journey started way back in 2017 when I was just a kid. I got my hands on JavaScript, Lua, and MySQL and started messing around with them on an old laptop. That's when I began creating website extensions and diving into the world of reverse engineering to tweak games.
-<br>
-Passionate about arts and technology, some of my hobbies are reverse engineering and games
-.</p>
-<br>
+I'm **Dasw** (xDaswx on GitHub), a software developer from São Paulo, Brazil, studying Software Development with Agile Methodology.
 
-### Discord
-<img src="https://discord.c99.nl/widget/theme-4/211186121571303425.png" width="350" class="medium-zoom-image" style="
-    background-color: black;
-    border-radius: 12px;
-    padding: 10px;
-"> <br>
+I started programming around 2017, as a kid on an old laptop, with JavaScript, Lua and MySQL. Browser extensions came first, then small projects for other people, and eventually what I do today: **the services behind online games**, from the client's networking to the backend, the database and the servers it all runs on.
 
+## What I work on
 
-<a target="blank_" href="https://discord.com/users/211186121571303425">Add me(discord)</a>
-<br>
-Email: <a href="mailto:dasw_4shi@protonmail.com">
-    dasw_4shi@protonmail.com</a><p></p>
+- **[Stumble Cups 0.56](/projects/stumble-cups/)**, which I own together with [rxve](https://github.com/rxvefr) and [Alone](https://github.com/alonexmz7): the biggest classic Stumble Guys server, with tournaments and ranked on PC, Android and iOS
+- **[Stumble Labs](/projects/stumble-labs/)**, which I created in 2022: a Stumble Guys tracker with player history, clans, leaderboards and a public API
+- Contributions to **Scopely** (Stumble Guys multiplayer services and the [content creator program](/projects/stumble-creators-program-forms/)) and to **Exit Games**' [tournament platform](/projects/stumblehelper/)
 
+## What I like doing
 
-<h2 class="relative group"> 
-    <div id="heading" class="anchor"></div>
-    <span class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#heading" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
-<h3 align="left">
+- Backends and APIs that hold up under real traffic
+- Infrastructure: containers, Kubernetes, CDNs, monitoring, and finding out why a database is slow
+- Game networking and performance on low-end phones
+- Web security
 
-### 🛠 Language and tools
+## Languages
 
-</h3>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xdaswx&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact" alt="xDaswx" class="medium-zoom-image">
-</div>
-<table>
-  <tbody><tr>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" class="medium-zoom-image">
-      <br><strong>Python</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="48" height="48" alt="TypeScript" class="medium-zoom-image">
-      <br><strong>TypeScript</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://angular.io/assets/images/logos/angularjs/AngularJS-Shield.svg" width="48" height="48" alt="React" class="medium-zoom-image">
-      <br><strong>Angular</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="48" height="48" alt="Tailwind" class="medium-zoom-image">
-      <br><strong>Tailwind</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" width="48" height="48" alt="Bootstrap" class="medium-zoom-image">
-      <br><strong>Bootstrap</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="48" height="48" alt="Material UI" class="medium-zoom-image">
-      <br><strong>Material UI</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" class="medium-zoom-image">
-      <br><strong>Node.js</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="48" height="48" alt="Express" class="medium-zoom-image">
-      <br><strong>Express</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" class="medium-zoom-image">
-      <br><strong>PostgreSQL</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="48" height="48" alt="Firebase" class="medium-zoom-image">
-      <br><strong>Firebase</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" class="medium-zoom-image">
-      <br><strong>Docker</strong>
-    </td>
-    <td align="center" height="108" width="208">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" alt="AWS" class="medium-zoom-image">
-      <br><strong>AWS</strong>
-    </td>
-  </tr>
-</tbody></table>
+Portuguese (native) · English (conversational) · Spanish (basic)
 
+## Contact
 
-<h2 class="relative group"> 
-    <div id="heading-1" class="anchor"></div>
-    <span class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
-        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#heading-1" aria-label="Anchor">#</a>
-    </span>        
-    
-</h2>
-<h3 align="left">
-
-### Stats
-
-</h3>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xdaswx&amp;theme=tokyonight&amp;hide_border=true" alt="xDaswx" class="medium-zoom-image">
-  <img width="300" src="https://github-readme-stats.vercel.app/api?username=xdaswx&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="xDaswx" class="medium-zoom-image">
-</div>
-<img src="https://komarev.com/ghpvc/?username=xdaswx&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="xDaswx" class="medium-zoom-image">
-
----
+- Discord: [Dasw](https://discord.com/users/211186121571303425)
+- Email: [dasw_4shi@protonmail.com](mailto:dasw_4shi@protonmail.com)
+- GitHub: [xDaswx](https://github.com/xdaswx)

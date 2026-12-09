@@ -29,9 +29,6 @@
         <div class="w-full thumbnail_card nozoom" style="background-image:url({{ .RelPermalink }});"></div>
         {{ end }}
       {{ end }}
-      {{- else -}}
-      {{- with $.Site.Params.images }}
-      <meta property="og:image" content="{{ index . 0 | absURL }}" />{{ end -}}
       {{- end -}}
       {{- end -}}
 
@@ -60,6 +57,12 @@
           href="{{ .RelPermalink }}">{{ .Title | emojify }}</div>
         {{ end }}
 
+        {{ with .Params.role }}
+        <div class="flex flex-row flex-wrap items-center gap-2 mt-1 text-sm font-semibold text-neutral-700 dark:text-neutral-300">
+          <span>{{ . }}{{ with $.Params.period }} · {{ . }}{{ end }}</span>
+          {{ if eq $.Params.status "archived" }}{{ partial "badge.html" "Archived" }}{{ end }}
+        </div>
+        {{ end }}
         <div class="text-sm text-neutral-500 dark:text-neutral-400">
           {{ partial "article-meta/basic.html" . }}
           <div style="margin-top: 10px;">

@@ -23,7 +23,7 @@ jobs:
           hugo-version: "0.123.8"
 
       - name: build hugo
-        run: hugo --minify
+        run: hugo --minify --cleanDestinationDir # drop stale files left in the tracked public/ folder
 
       - name: upload artifact
         uses: actions/upload-pages-artifact@v3

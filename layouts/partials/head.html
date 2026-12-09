@@ -7,14 +7,14 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     {{/* Title */}}
     {{ if .IsHome -}}
-    <title>Dasw - Backend Developer | Security</title>
-    <meta name="title" content="Dasw - Backend Developer | Security" />
+    <title>Dasw (xDaswx) · Developer · Stumble Cups & Stumble Labs</title>
+    <meta name="title" content="Dasw (xDaswx) · Developer · Stumble Cups & Stumble Labs" />
     {{- else -}}
     <title>{{ .Title | emojify }} &middot; {{ .Site.Title | emojify }}</title>
     <meta name="title" content="{{ .Title | emojify }} &middot; {{ .Site.Title | emojify }}" />
     {{- end }}
     {{/* Metadata */}}
-    {{ with (.Params.Summary | default .Params.Description) | default .Site.Params.description -}}
+    {{ with (.Params.Description | default .Params.Summary) | default .Site.Params.description -}}
     <meta name="description" content="{{ . }}" />
     {{- end }}
     {{ with  .Params.Tags | default .Site.Params.keywords -}}
@@ -103,7 +103,9 @@
     {{ template "_internal/twitter_cards.html" . }}
     {{/* Schema */}}
     {{ partial "schema.html" . }}
-    {{/* Person / ProfilePage schema - helps Google associate the "Dasw" entity with this site */}}
+    {{/* Person / ProfilePage schema - helps Google associate the "Dasw" entity with this site.
+         jsonify output must be piped through safeJS: inside <script> Go's html/template
+         re-escapes plain strings, which turned "Dasw" into "\"Dasw\"". */}}
     {{ if .IsHome }}
     {{- $sameAs := slice -}}
     {{- range $link := .Site.Author.links -}}
@@ -117,12 +119,13 @@
       "@type": "ProfilePage",
       "mainEntity": {
         "@type": "Person",
-        "name": {{ .Site.Author.name | default .Site.Title | jsonify }},
-        "url": {{ .Site.BaseURL | jsonify }},
-        "image": {{ "img/avatar.jpg" | absURL | jsonify }},
-        "jobTitle": "Backend Developer",
-        "description": {{ .Description | default .Site.Params.description | default .Site.Title | jsonify }},
-        "sameAs": {{ $sameAs | jsonify }}
+        "name": {{ .Site.Author.name | default .Site.Title | jsonify | safeJS }},
+        "alternateName": ["xDaswx"],
+        "url": {{ .Site.BaseURL | jsonify | safeJS }},
+        "image": {{ "img/avatar.jpg" | absURL | jsonify | safeJS }},
+        "jobTitle": "Software Developer",
+        "description": {{ .Description | default .Site.Params.description | default .Site.Title | jsonify | safeJS }},
+        "sameAs": {{ $sameAs | append "https://github.com/StumbleCups" "https://github.com/StumbleLabs" | jsonify | safeJS }}
       }
     }
     </script>

@@ -10,13 +10,14 @@ title = "Dasw"
   dateFormat = "2006-01-02"
   # logo = "img/logo.png"
   # secondaryLogo = "img/secondary-logo.png"
-  description = "Dasw"
+  description = "Dasw (xDaswx), developer from Brazil. Owner of Stumble Cups, creator of Stumble Labs, contributor to Scopely (Stumble Guys) and Exit Games (Photon)."
+  images = ["img/avatar.jpg"] # fallback og:image / twitter image for pages without their own
   # copyright = "Copy, _right?_ :thinking_face:"
 
 [author]
   name = "Dasw"
   image = "img/avatar.jpg"
-  headline = "Developer"
+  headline = "Software Developer · Backend & Infra"
   # bio = ""
   links = [
     { github = "https://github.com/xdaswx" },

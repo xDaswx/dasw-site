@@ -2,7 +2,7 @@
 title: "Liris Art Collection"
 date: 2024-02-04T20:36:05+08:00
 lastmod: 
-tags: ["Html/Css","Node.js", "Myphpadmin","MySQL"]
+tags: ["Html/Css","Node.js", "phpMyAdmin","MySQL"]
 summary: "This is a simple website for Liris, a singer who sings very well and makes beautiful drawings.
 There are simple implementations such as using the YouTube API"
 slug: liris

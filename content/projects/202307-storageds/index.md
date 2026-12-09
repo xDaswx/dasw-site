@@ -4,7 +4,7 @@ date: 2023-07-17T12:14:12+08:00
 tags: ["Html/Css", "Aws","Node.js"]
 summary: "Free temporary file hosting for everyone! AWS Cloud"
 slug: storageds
-description: "Free temporary file hosting for everyone!"
+description: "StorageDS: free temporary file hosting built with Node.js, Express, TypeScript, PostgreSQL and AWS S3 lifecycle rules."
 ---
 
 ---
@@ -15,7 +15,7 @@ description: "Free temporary file hosting for everyone!"
 </div>
 I used this when I didn't have discord nitro, so I could send files to discord even if I exceeded the file size limit
 
-# StorageDS
+## StorageDS
 
 StorageDS is a platform for temporary file storage, developed using Mustache, Node.js, Express, Typescript, PostgreSQL, and AWS S3. You can access the fullstack application [here](https://storageds.cloud/). For the source code, please visit the [Git Repo](https://github.com/xDaswx/custom-file-storage).
 
