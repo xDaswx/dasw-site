@@ -7,7 +7,7 @@ tags: ["Html/Css","Angular", "PostgreSQL", "Sequelize", "TypeScript", ".NET"]
 weight: 3
 role: "Contributor · Scopely / Exit Games"
 slug: stumblehelper
-description: "Internal tournament management dashboard for the Stumble Guys team, built as a sub-service of Exit Games' tournament SDK with Angular, TypeScript, PostgreSQL and .NET."
+description: "Internal tournament dashboard for the Stumble Guys team, a sub-service of Exit Games' tournament SDK built with Angular, TypeScript, PostgreSQL and .NET."
 summary: "Internal tournament management dashboard for the Stumble Guys team, part of Exit Games' tournament SDK."
 ---
 

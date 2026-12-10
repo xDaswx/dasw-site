@@ -57,10 +57,10 @@
           href="{{ .RelPermalink }}">{{ .Title | emojify }}</div>
         {{ end }}
 
-        {{ with .Params.role }}
+        {{ if or .Params.role (eq .Params.status "archived") }}
         <div class="flex flex-row flex-wrap items-center gap-2 mt-1 text-sm font-semibold text-neutral-700 dark:text-neutral-300">
-          <span>{{ . }}{{ with $.Params.period }} · {{ . }}{{ end }}</span>
-          {{ if eq $.Params.status "archived" }}{{ partial "badge.html" "Archived" }}{{ end }}
+          {{ with .Params.role }}<span>{{ . }}{{ with $.Params.period }} · {{ . }}{{ end }}</span>{{ end }}
+          {{ if eq .Params.status "archived" }}{{ partial "badge.html" "Archived" }}{{ end }}
         </div>
         {{ end }}
         <div class="text-sm text-neutral-500 dark:text-neutral-400">

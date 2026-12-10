@@ -6,14 +6,14 @@ role: "Creator & maintainer"
 period: "2022 – present"
 status: "active"
 tags: ["TypeScript", "Node.js", "PostgreSQL", "Redis", "RabbitMQ", "Angular", "Python", "Docker", "Prometheus", "Grafana"]
-description: "Stumble Labs is a Stumble Guys tracker with player profiles, stats and ranked history, clans, leaderboards, a game config changelog and a public API. Created and maintained by Dasw since 2022."
-summary: "A Stumble Guys tracker: player profiles and stats history, clans, leaderboards, tournaments, a public API and Discord login."
+description: "Stumble Labs, a Stumble Guys stats and analytics platform: player tracking, ranked history, clans, leaderboards and a public API. By Dasw, since 2022."
+summary: "A Stumble Guys stats and analytics platform: player tracking and stats history, clans, leaderboards, tournaments, a public API and Discord login."
 slug: stumble-labs
 ---
 
 **Creator & maintainer · 2022 – present** · [stumblelabs.net](https://stumblelabs.net/) · [GitHub](https://github.com/StumbleLabs)
 
-Stumble Labs is a **Stumble Guys tracker** I created in 2022 and still maintain. Players look up any profile and follow how it changes over time, and developers, content creators and Discord bots use its data through a public API.
+Stumble Labs is a **stats and analytics platform for Stumble Guys** I created in 2022 and still maintain. Players look up any profile and follow how it changes over time, and developers, content creators and Discord bots use its data through a public API.
 
 ## What it does
 
@@ -35,6 +35,8 @@ Stumble Labs is a **Stumble Guys tracker** I created in 2022 and still maintain.
 - **Auth service:** Python (Flask) with Discord OAuth2 and MongoDB
 - **Infrastructure:** Docker containers behind Traefik, Cloudflare in front, images built by GitHub Actions and rolled out automatically
 - **Monitoring:** Prometheus metrics on every route, queue and cache, with Grafana dashboards for players online, indexing progress and API health
+
+More on how the indexer works in [How Stumble Labs handles 42 million records without hammering the game's internal servers](/posts/how-stumble-labs-handles-millions-of-records/).
 
 **Stack:** TypeScript · Node.js · Express · PostgreSQL · Redis · RabbitMQ · Angular · Python · Flask · MongoDB · Docker · Traefik · Cloudflare · GitHub Actions · Prometheus · Grafana
 

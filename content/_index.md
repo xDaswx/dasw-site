@@ -1,6 +1,6 @@
 ---
 title: "Dasw"
-description: "Dasw (xDaswx) is a software developer from Brazil working on game services, backend and infrastructure. Owner of Stumble Cups 0.56, creator of Stumble Labs, contributor to Scopely (Stumble Guys) and Exit Games (Photon)."
+description: "Dasw (xDaswx), developer from Brazil. Owner of Stumble Cups 0.56, creator of Stumble Labs, contributor to Scopely (Stumble Guys) and Exit Games (Photon)."
 ---
 
 <section class="first-section-main">

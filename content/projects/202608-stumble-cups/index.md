@@ -3,15 +3,15 @@ title: "Stumble Cups 0.56"
 date: 2026-08-27
 weight: 1
 role: "Owner"
-period: "2026 – present"
+period: "2026"
 status: "active"
 tags: ["C#", "C++", "Photon Quantum", "TypeScript", "PostgreSQL", "Protobuf", "Cloudflare", "Grafana", "Prometheus"]
-description: "Stumble Cups 0.56 is the biggest classic Stumble Guys server: 32-player knockouts, tournaments, ranked and replays on PC, Android and iOS, with a community of 230,000+ on Discord. Owned and developed by Dasw, rxve and Alone."
+description: "Stumble Cups 0.56, the biggest classic Stumble Guys server: tournaments, ranked and replays on PC, Android and iOS. Owned by Dasw, rxve and Alone."
 summary: "The biggest classic Stumble Guys server: 32-player knockouts, tournaments, ranked and replays on PC, Android and iOS."
 slug: stumble-cups
 ---
 
-**Owner · 2026 – present** · [stumblecups.com](https://stumblecups.com/) · [tournament-api.com](https://tournament-api.com/) · [GitHub](https://github.com/StumbleCups) · [Discord](https://discord.gg/cups)
+**Owner · 2026** · [stumblecups.com](https://stumblecups.com/) · [tournament-api.com](https://tournament-api.com/) · [GitHub](https://github.com/StumbleCups) · [Discord](https://discord.gg/cups)
 
 [Stumble Guys](https://www.stumbleguys.com/) is a multiplayer party knockout game for mobile and PC. Stumble Cups 0.56 is the biggest **classic Stumble Guys** server: the 0.56 maps and feel a lot of players grew up with, on **PC, Android and iOS**. I own the project together with [rxve](https://github.com/rxvefr) and [Alone](https://github.com/alonexmz7), and I work across the whole stack: the game client, the servers, the backend and the Tournament API.
 

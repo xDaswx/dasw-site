@@ -66,6 +66,11 @@
 
 
 [[main]]
+  name = "Posts"
+  pageRef = "posts"
+  weight = 20
+
+[[main]]
   name = "About"
   pageRef = "about"
   weight = 40
@@ -77,8 +82,13 @@
 
 [[footer]]
   name = "Projects"
-  pageRef = "project"
+  pageRef = "projects"
   weight = 10
+
+[[footer]]
+  name = "Posts"
+  pageRef = "posts"
+  weight = 15
 
 [[footer]]
   name = "Tags"

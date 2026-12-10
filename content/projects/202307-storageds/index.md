@@ -4,24 +4,26 @@ date: 2023-07-17T12:14:12+08:00
 tags: ["Html/Css", "Aws","Node.js"]
 summary: "Free temporary file hosting for everyone! AWS Cloud"
 slug: storageds
+status: "archived"
 description: "StorageDS: free temporary file hosting built with Node.js, Express, TypeScript, PostgreSQL and AWS S3 lifecycle rules."
 ---
 
 ---
 
 
-<div style="display:flex;justify-content:center">
-  <a style="margin-left:5px"  target="_blank" href="https://storageds.cloud/">Storage-Ds</a>
-</div>
-I used this when I didn't have discord nitro, so I could send files to discord even if I exceeded the file size limit
+{{< alert "circle-info" >}}
+StorageDS has been deactivated and the site is no longer online. The source code is still on [GitHub](https://github.com/xDaswx/custom-file-storage).
+{{< /alert >}}
+
+I built this when I didn't have discord nitro, so I could send files to discord even if I exceeded the file size limit
 
 ## StorageDS
 
-StorageDS is a platform for temporary file storage, developed using Mustache, Node.js, Express, Typescript, PostgreSQL, and AWS S3. You can access the fullstack application [here](https://storageds.cloud/). For the source code, please visit the [Git Repo](https://github.com/xDaswx/custom-file-storage).
+StorageDS was a platform for temporary file storage, developed using Mustache, Node.js, Express, Typescript, PostgreSQL, and AWS S3. The source code is on [GitHub](https://github.com/xDaswx/custom-file-storage).
 
 ## Overview
 
-StorageDS allows users to temporarily store files securely. It features dynamic frontend development using the Mustache Engine and robust backend integration with Node.js and AWS S3 for scalable file storage. Additionally, PostgreSQL is used for database management, and file flow control is achieved with Lifecycle present in the S3 Bucket.
+StorageDS allowed users to temporarily store files securely. It features dynamic frontend development using the Mustache Engine and robust backend integration with Node.js and AWS S3 for scalable file storage. Additionally, PostgreSQL is used for database management, and file flow control is achieved with Lifecycle present in the S3 Bucket.
 
 ## Technologies Used
 
@@ -100,6 +102,6 @@ The project consists of several main components:
 
 ## Conclusion
 
-StorageDS provides a reliable platform for temporary file storage, leveraging modern technologies such as Mustache, Node.js, Express, PostgreSQL, and AWS S3. Whether you're looking to store images, videos, or other files securely, StorageDS has you covered.
+StorageDS was a temporary file storage platform built with Mustache, Node.js, Express, PostgreSQL and AWS S3. The site is no longer online, but the code is still available on GitHub.
 
 ---

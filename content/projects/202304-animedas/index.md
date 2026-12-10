@@ -6,31 +6,21 @@ tags: ["Html/Css","Angular","Node.js","PostgreSQL"]
 
 
 slug: animedas
+status: "archived"
 #deployed: "asd"
 description: "Animedas: a free anime icon library with a full-stack Angular 16 front end and a Node.js, Express and PostgreSQL back end."
 summary: "A free anime icon library: Angular 16 front end, Node.js and PostgreSQL back end."
 ---
 
-<div style="display:flex;justify-content:center">
-  <a style="margin-left:5px"  target="_blank" href="https://www.animedas.pics/">Animedas</a>
-</div>
+{{< alert "circle-info" >}}
+Animedas has been deactivated and the site is no longer online. The source code is still on [GitHub](https://github.com/xDaswx/animedas).
+{{< /alert >}}
 
-
-<img src="https://user-images.githubusercontent.com/69166890/230820887-3b2e84c8-dcfd-4d37-a897-8ffd718766aa.png" height="100px" class="medium-zoom-image" style="
-    height: 68px;
-    border-radius: 5px;
-">
 ## Animedas
 
-Animedas is a website that I created to provide high-quality and free anime icons for personal and commercial use. 
-The main goal of this project is to offer a diverse and comprehensive collection of anime-inspired icons that can be used on various platforms such as websites, apps, games, and more.
+Animedas was a website I created to provide high-quality, free anime icons for personal and commercial use.
+The goal was to offer a diverse collection of anime-inspired icons that could be used on websites, apps, games and more.
 
-Animedas features an intuitive and easy-to-use interface where users can browse through different categories of icons and download them for free.
+It had an easy-to-use interface where users could browse different categories of icons and download them for free, and an option to request new icons for the collection.
 
-Furthermore, Animedas icons are regularly updated with new additions,keeping the collection fresh and interesting. 
-The website also offers the option to request new icons that can be added to the collection.
-
-Animedas is a project in constant evolution and I am always working to improve the quality and quantity of the available icons. 
-I hope this website can be useful to you in your projects and I appreciate your visit and use of the resources available here.
-
-If you have any suggestions or questions, please do not hesitate to contact me. Thank you for using Animedas!
+The front end was built with Angular 16, and the back end with Node.js, Express and PostgreSQL.
